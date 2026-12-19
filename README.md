@@ -1,11 +1,17 @@
 ## Plants Ecommerce Shop
 # Project Structure:
-assets
-    audio
+assets/
+    audio/
     images/
     videos/
 css/
 html/
-js/
-puplic/
+public/
+    extension.zip
 README.md
+
+### Technologies Used:
+
+HTML
+CSS
+JS
